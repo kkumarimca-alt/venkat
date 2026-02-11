@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to my web page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">■</span>
+                <span class="logo-text">HopeHands Foundation</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="causes.html">Causes</a></li>
+                <li><a href="donate.html">Donate</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="donate.html" class="btn-donate-nav">Donate Now</a></li>
+            </ul>
+        </div>
+    </nav>
+   <section class="donate-section">
+        <div class="container">
+            <h1 class="main-title">Make a Difference Today</h1>
+            <p class="subtitle">Your generous donation will help us continue our mission to support communities in need. Choose an amount below or enter a custom amount to make a secure donation.</p>
+
+            <form class="donation-form">
+                <div class="form-group">
+                    <h2 class="section-heading">Donor Information</h2>
+                    <input type="text" placeholder="Name" class="form-input" required>
+                    <input type="email" placeholder="Email" class="form-input" required>
+                    <input type="text" placeholder="Address" class="form-input" required>
+                </div>
+
+                <div class="amount-section">
+                    <h2 class="section-heading">Select Donation Amount</h2>
+                    <div class="amount-grid">
+                        <button type="button" class="amount-btn">₹500</button>
+                        <button type="button" class="amount-btn">₹1000</button>
+                        <button type="button" class="amount-btn">₹2000</button>
+                        <button type="button" class="amount-btn">Custom</button>
+                    </div>
+
+                    <div class="cause-selector-wrapper">
+                        <select class="form-input select-cause">
+                            <option value="" disabled selected>Select a Cause</option>
+                            <option value="healthcare">Healthcare for Children</option>
+                            <option value="education">Education for All</option>
+                            <option value="poverty">Poverty Relief</option>
+                            <option value="environment">Environmental Sustainability</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-footer">
+                    <a href="secure.html" class="btn-secure-submit">Donate Securely</a>
+                    <p class="security-note">Your donation is safe with us. We use secure payment processing.</p>
+                </div>
+            </form>
+        </div>
+    </section>
+     <footer class="footer">
+    <div class="footer-container">
+
+        <!-- Navigation Links -->
+        <div class="footer-links">
+            <a href="#">About Us</a>
+            <a href="#">Our Programs</a>
+            <a href="#">Volunteer</a>
+            <a href="#">Donate</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <!-- Social Icons -->
+        <div class="footer-social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+
+        <!-- Copyright -->
+        <div class="footer-copy">
+            © 2024 HopeHands Foundation. All rights reserved.
+        </div>
+
+    </div>
+</footer>
+
+    
+</body>
+</html>
